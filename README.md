@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Jingqi Sun 👋
 
-<!--
-**sjingqi04-cmd/sjingqi04-cmd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Undergraduate in Intelligent Earth Exploration (智能地球探测) at Shandong Institute of Petroleum and Chemical Technology, China.
 
-Here are some ideas to get you started:
+- 🌍 Interested in remote sensing, earth & environmental data science, and machine learning
+- 🤖 Heavy user and builder of AI agents
+- 🎧 Maintaining a custom build of Interlude-Music
+- 🛠️ Participating in MLH Global Hack Week
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+ORCID: [0009-0001-3081-4414](https://orcid.org/0009-0001-3081-4414)
+
+
+
+
